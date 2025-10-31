@@ -1,0 +1,36 @@
+.admin-panel-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.admin-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.5rem;
+  width: 250px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s;
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.admin-card h4 {
+  margin-bottom: 0.5rem;
+  font-size: 18px;
+}
+
+.admin-card p {
+  color: #555;
+  font-size: 14px;
+}

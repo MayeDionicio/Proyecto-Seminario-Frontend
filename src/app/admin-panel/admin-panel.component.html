@@ -1,0 +1,29 @@
+<div class="admin-panel-container">
+  <h2>Panel Administrativo</h2>
+
+<div class="card-grid">
+  <div class="admin-card" (click)="irARuta('/register-product')">
+    <h4>📦 Registrar Producto</h4>
+    <p>Agrega un nuevo producto</p>
+  </div>
+
+  <div class="admin-card" (click)="irARuta('/listar-productos')">
+    <h4>📋 Listar Productos</h4>
+    <p>Ver, editar o eliminar productos existentes</p>
+  </div>
+
+  <div class="admin-card" (click)="irARuta('/edit-user')">
+    <h4>👥 Gestión de Usuarios</h4>
+    <p>Editar o eliminar usuarios registrados</p>
+  </div>
+
+  <div class="admin-card" (click)="irARuta('/view-orders')">
+    <h4>🧾 Ver Pedidos</h4>
+    <p>Consulta el historial de pedidos realizados</p>
+  </div>
+
+  <div class="admin-card" (click)="irARuta('/dashboard-admin')">
+    <h4>📊 Estadísticas</h4>
+    <p>Visualiza gráficas de pedidos e ingresos</p>
+  </div>
+</div>

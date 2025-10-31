@@ -1,0 +1,11 @@
+#map {
+  height: 100%;
+  width: 100%;
+}
+.estimated-time {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}

@@ -1,0 +1,35 @@
+<div class="productos-container">
+  <h2>Gestión de Productos</h2>
+
+  <!-- Buscador -->
+  <input type="text" [(ngModel)]="searchTerm" placeholder="Buscar productos..." class="search-box" />
+
+  <!-- Tabla de productos -->
+  <table class="productos-table">
+    <thead>
+      <tr>
+        <th>Imagen</th>
+        <th>Nombre</th>
+        <th>Descripción</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let producto of productosFiltrados">
+        <td>
+          <img *ngIf="producto.imagenUrl" [src]="producto.imagenUrl" alt="imagen" class="product-image">
+        </td>
+        <td>{{ producto.nombre }}</td>
+        <td>{{ producto.descripcion || '-' }}</td>
+        <td>Q {{ producto.precio | number: '1.2-2' }}</td>
+        <td>{{ producto.stock ?? '-' }}</td>
+        <td>
+          <button (click)="editarProducto(producto)" class="action-btn edit-btn">✏️ Editar</button>
+          <button (click)="eliminarProducto(producto)" class="action-btn delete-btn">🗑️ Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
